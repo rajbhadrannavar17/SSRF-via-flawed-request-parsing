@@ -1,0 +1,6 @@
+title: SSRF via Flawed Request Parsing
+description: PortSwigger Web Security Academy lab write-up
+theme: minima
+url: https://rajbhadrannavar17.github.io
+baseurl: /SSRF-via-flawed-request-parsing
+markdown: kramdown
